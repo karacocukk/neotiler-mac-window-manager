@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Lightweight, native macOS window manager with smart workspaces, custom snap areas, trackpad gestures, and more.</strong>
+  <strong>Lightweight, native macOS window manager with Windows-style live Dock previews, visual Cmd+Tab switcher, custom snap zones, smart workspaces, and trackpad gestures.</strong>
 </p>
 
 <p align="center">
@@ -256,9 +256,25 @@ BetterSnapTool ($2.99) has custom snap areas but lacks workspaces, gestures, app
 
 ### vs macOS Built-in Tiling
 
-macOS Sequoia introduced basic tiling, but it only supports halves and quarters. No custom areas, no workspaces, no gestures, no keyboard customization.
+macOS introduced basic tiling, but it only supports halves and quarters. No custom areas, no workspaces, no gestures, no keyboard customization.
 
 👉 [Full Comparison: NeoTiler vs macOS Built-in Tiling](https://getneotiler.com/macos-tiling-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo)
+
+### More Detailed Comparisons (Dock Previews, Gestures & Tiling)
+
+Looking to replace a specific legacy or niche macOS tool? See our side-by-side breakdowns:
+
+| Tool Replaced | What NeoTiler Adds | Comparison Page |
+| :--- | :--- | :--- |
+| **HyperDock** | Maintained Apple Silicon & macOS 27 live Dock previews + full snapping | [HyperDock Alternative](https://getneotiler.com/hyperdock-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **DockDoor** | Live Dock previews combined with custom snap zones & workspaces in one app | [DockDoor Alternative](https://getneotiler.com/dockdoor-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **Wins** | Windows-style Dock previews, Aero Shake, custom grids & visual Cmd+Tab | [Wins Alternative](https://getneotiler.com/wins-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **AltTab** | Visual per-window switcher paired with full window management | [AltTab Alternative](https://getneotiler.com/alttab-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **Swish** | Trackpad gestures plus keyboard shortcuts, Dock previews & workspaces | [Swish Alternative](https://getneotiler.com/swish-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **AeroSpace** | Fast keyboard tiling without managing complex TOML config files | [AeroSpace Alternative](https://getneotiler.com/aerospace-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **SizeUp** | Preserves classic `⌃⌥⌘→/←` multi-display shortcuts on modern macOS | [SizeUp Alternative](https://getneotiler.com/sizeup-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **Spectacle** | Drop-in modern Apple Silicon replacement with workspaces & previews | [Spectacle Alternative](https://getneotiler.com/spectacle-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
+| **BetterTouchTool** | Focused, zero-bloat window manager without steep configuration overhead | [BetterTouchTool Alternative](https://getneotiler.com/bettertouchtool-alternative?utm_source=github&utm_medium=readme&utm_campaign=public_repo) |
 
 ---
 

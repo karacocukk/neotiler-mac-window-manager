@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.3] - 2026-11-21
+### Improved
+- **Permanent Offline License Verification:** Introduced a 2-stage permanent offline license check so activated Macs stay verified seamlessly without requiring ongoing internet access.
+- **Checkout & Build Reliability:** Updated in-app pricing links and hardened the release notarization pipeline for smoother updates.
+
+## [2.4.2] - 2026-11-09
+### Fixed
+- **License Key Auto-Sanitization:** Automatically sanitizes pasted license keys to strip stray invisible characters and normalize Unicode dashes copied from email clients.
+
 ## [2.4.1] - 2026-10-29
 ### Fixed
 - **Accidental Drag-Snap Prevention:** Fixed an issue where switching focus between windows or copying and pasting text across split windows could inadvertently trigger an unexpected corner snap.
@@ -85,7 +94,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [2.2.0] - 2026-07-27
 ### Added
-- **Keyboard Lock Feature** — Quickly lock your keyboard using a shortcut.
+- **Keyboard Lock Feature:** Quickly lock your keyboard using a shortcut.
 - Added Simplified Chinese to the language selection.
 
 ## [2.1.2] - 2026-07-24
