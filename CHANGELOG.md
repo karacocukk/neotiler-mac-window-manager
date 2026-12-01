@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.5] - 2026-12-01
+### Fixed
+- **macOS 27 System Gesture Passthrough:** Updated `SafeMultitouchBridge`'s native `MTRegisterContactFrameCallback` ABI signature to return `Int32` (`0`), ensuring macOS 27+ cleanly passes trackpad frames through to native 3- and 4-finger system gestures while custom trackpad gestures are active. Fully backwards-compatible across macOS 13 through macOS 27+.
+
 ## [2.4.4] - 2026-12-01
 ### Fixed (Critical Stability Update)
 - **Fixed macOS Sleep/Wake Crash (`SIGILL`):** Replaced the third-party `OpenMultitouchSupport` framework with a native, crash-safe Swift multitouch bridge (`SafeMultitouchBridge`), eliminating unexpected background exits when a Mac enters sleep or wakes up.
