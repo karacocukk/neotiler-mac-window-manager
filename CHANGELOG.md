@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.4] - 2026-12-01
+### Fixed (Critical Stability Update)
+- **Fixed macOS Sleep/Wake Crash (`SIGILL`):** Replaced the third-party `OpenMultitouchSupport` framework with a native, crash-safe Swift multitouch bridge (`SafeMultitouchBridge`), eliminating unexpected background exits when a Mac enters sleep or wakes up.
+- **On-Demand Trackpad Hardware:** Trackpad multitouch monitoring now activates strictly when at least one trackpad gesture is enabled or during gesture recording, reducing background overhead to zero for non-gesture users.
+
+### Improved
+- **Trial Feedback UX:** Added a tactile "Don't show again" button (localized across all 12 languages), automatic snooze when dismissing via Close/Cancel, and direct discounted checkout.
+
 ## [2.4.3] - 2026-11-21
 ### Improved
 - **Permanent Offline License Verification:** Introduced a 2-stage permanent offline license check so activated Macs stay verified seamlessly without requiring ongoing internet access.
