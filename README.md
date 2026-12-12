@@ -19,7 +19,7 @@
   <a href="https://getneotiler.com?utm_source=github&utm_medium=readme&utm_campaign=public_repo"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_FREE_TRIAL-14_Days_Full_Features-FF6B35?style=for-the-badge&labelColor=1a1a2e&logoColor=white" alt="Download Free Trial"></a>
 </p>
 
-> **🎁 Black Friday 2026:** Get the Lifetime License for **$6.99** (30% off) with code **`BF30`** until **December 1, 2026**. [Claim the deal →](https://getneotiler.com/#pricing?utm_source=github&utm_medium=readme&utm_campaign=black_friday_2026)
+> **🎁 New Year 2027:** Get the Lifetime License for **$6.99** (30% off) with code **`NY30`** until **January 4, 2027**. [Claim the deal →](https://getneotiler.com/#pricing?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027)
 
 ---
 
@@ -182,7 +182,7 @@ NeoTiler is built with a **privacy-first** philosophy:
 
 No subscriptions. No hidden fees. No upsells.
 
-> **Black Friday 2026:** **$6.99** with code `BF30` until December 1, 2026.
+> **New Year 2027:** **$6.99** with code `NY30` until January 4, 2027.
 
 <p align="center">
   <a href="https://getneotiler.com?utm_source=github&utm_medium=readme&utm_campaign=public_repo"><img src="https://img.shields.io/badge/⬇_GET_NEOTILER-$9.99_Lifetime-FF6B35?style=for-the-badge&labelColor=1a1a2e" alt="Get NeoTiler"></a>
