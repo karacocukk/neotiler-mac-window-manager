@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.6] - 2026-12-19
+### Added
+- **Restore Window Size on Unsnap:** When you drag a window away from its snapped position (after snapping it with Drag Snap), it automatically returns to its previous freeform size while staying anchored under your cursor.
+- **New Preference Toggle:** Added a **Restore Window Size on Unsnap** toggle (enabled by default) under **Preferences → Shortcuts** right below *Keep App Layout When Adding Custom Snap*.
+
+### Improved
+- **Smart State & Memory Management:** Preserves the original freeform size across back-to-back snaps, respects manual window resizes, clears stale state when moving windows across displays via shortcuts, and automatically cleans up records for closed windows and terminated apps.
+- **Preserved Existing Workflows:** Scoped strictly to Drag Snap windows so keyboard shortcuts, menu bar snapping, workspaces, and auto-snap rules continue to behave exactly as before.
+- **Full Localization:** Added natural, concise translations for the new setting and tooltip across all 12 supported languages.
+
 ## [2.4.5] - 2026-12-01
 ### Fixed
 - **macOS 27 System Gesture Passthrough:** Updated `SafeMultitouchBridge`'s native `MTRegisterContactFrameCallback` ABI signature to return `Int32` (`0`), ensuring macOS 27+ cleanly passes trackpad frames through to native 3- and 4-finger system gestures while custom trackpad gestures are active. Fully backwards-compatible across macOS 13 through macOS 27+.
