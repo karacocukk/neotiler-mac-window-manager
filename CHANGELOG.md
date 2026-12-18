@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.7] - 2026-12-19
+### Changed
+- **Restore Window Size on Unsnap (Off by Default):** Changed the default value of **Restore Window Size on Unsnap** to **disabled** so existing users updating to this release keep their familiar Drag Snap behavior unless they opt in under **Preferences → Shortcuts**.
+
 ## [2.4.6] - 2026-12-19
 ### Added
 - **Restore Window Size on Unsnap:** When you drag a window away from its snapped position (after snapping it with Drag Snap), it automatically returns to its previous freeform size while staying anchored under your cursor.
