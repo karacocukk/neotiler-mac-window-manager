@@ -44,6 +44,7 @@ Here is an honest comparison of how NeoTiler stacks up against the competition i
 | Feature | Rectangle | Magnet | **NeoTiler** |
 |:---|:---:|:---:|:---:|
 | Basic Window Snapping | ✅ | ✅ | **✅** |
+| Restore Window Size on Unsnap | ✅ | ✅ | **✅** |
 | Custom Snap Areas | Pro Only | ❌ | **✅** |
 | Smart Workspaces | Pro Only | ❌ | **✅** |
 | Cursor Sync & Custom Snap Zones | ❌ | ❌ | **✅** |
