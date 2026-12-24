@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.8] - 2026-12-25
+### Improved
+- **Sleep & Wake Reliability:** Improved background state handling and stability when waking your Mac from sleep or running NeoTiler continuously across long sessions.
+- **Fullscreen Awareness:** Added fullscreen app detection so background notifications and in-app windows stay out of the way during fullscreen videos, games, and presentations.
+- **Menu Bar & UI Polish:** Improved menu bar responsiveness and resolved minor SwiftUI layout warnings for smoother everyday performance.
+
 ## [2.4.7] - 2026-12-19
 ### Changed
 - **Restore Window Size on Unsnap (Off by Default):** Changed the default value of **Restore Window Size on Unsnap** to **disabled** so existing users updating to this release keep their familiar Drag Snap behavior unless they opt in under **Preferences → Shortcuts**.
