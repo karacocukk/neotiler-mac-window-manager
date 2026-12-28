@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.9] - 2026-12-28
+### Fixed
+- **Short Computer Name Compatibility:** Automatically handles very short or empty Mac computer names cleanly during setup and activation.
+- **Improved Device Name Detection:** Switched to native macOS SystemConfiguration for instant, reliable computer name detection without DNS lookup delays.
+
 ## [2.4.8] - 2026-12-25
 ### Improved
 - **Sleep & Wake Reliability:** Improved background state handling and stability when waking your Mac from sleep or running NeoTiler continuously across long sessions.
