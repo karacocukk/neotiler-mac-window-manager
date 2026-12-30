@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2.4.10] - 2026-12-30
+### Improved
+- **Gentle Update Reminders:** Background update checks no longer interrupt fullscreen movies, presentations, or active work with sudden pop-ups.
+- **Menu Bar Update Indicator:** When a new version is available, a subtle blue dot appears on the NeoTiler menu bar icon with a one-click update option at the top of the menu. Clicking Remind Me Later dismisses the dot while keeping the menu entry handy until you update or skip the version.
+- **Full Localization:** Localized the new menu bar update indicator across all 12 supported languages.
+
 ## [2.4.9] - 2026-12-28
 ### Fixed
 - **Short Computer Name Compatibility:** Automatically handles very short or empty Mac computer names cleanly during setup and activation.
